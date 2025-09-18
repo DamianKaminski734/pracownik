@@ -18,7 +18,7 @@ namespace projekt
     {
         public MainWindow()
         {
-            InitializeComponent();
+          
         }
     }
 }
